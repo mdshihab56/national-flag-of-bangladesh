@@ -45,20 +45,7 @@ No framework or build step is required.
 
 You can also use the VS Code Live Server extension for local development.
 
-## Deploy on Vercel
 
-This is a static website and does not require a build command.
-
-1. Push the project to a GitHub repository.
-2. Sign in to [Vercel](https://vercel.com/) and choose **Add New → Project**.
-3. Import the GitHub repository.
-4. Keep the framework preset as **Other**.
-5. Set the root directory to the folder containing `index.html`.
-6. Leave the build command empty.
-7. Leave the output directory as `.` (the project root).
-8. Click **Deploy**.
-
-Whenever you push changes to the connected GitHub branch, Vercel can automatically redeploy the site.
 
 ## Project Structure
 
