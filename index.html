@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b16">
+  <meta name="description" content="An interactive guide to the National Flag of Bangladesh, its specifications, history and designer.">
+  <title>National Flag of Bangladesh — Interactive Flag Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="splash-screen" id="splashScreen" role="status" aria-live="polite" aria-label="Loading National Flag of Bangladesh">
+    <div class="splash-content">
+      <div class="splash-flag" aria-hidden="true"><span></span></div>
+      <div class="splash-kicker">WELCOME TO</div>
+      <div class="splash-title">NATIONAL FLAG <i>/</i><br>BANGLADESH</div>
+      <div class="splash-anniversary" aria-label="55 years of victory"><span>55</span><b>YEARS OF VICTORY</b></div>
+      <div class="splash-progress"><span></span></div>
+      <div class="splash-status"><span>PREPARING YOUR EXPERIENCE</span><b>03 SEC</b></div>
+      <div class="splash-credit">MADE BY MD. SHIHAB SIKDER</div>
+    </div>
+  </div>
+
+  <div class="ambient-bg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div class="scanlines" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="National Flag of Bangladesh home">
+      <span class="brand-mark"><i></i></span><span>NATIONAL FLAG<span class="brand-slash">/</span> BANGLADESH</span>
+    </a>
+    <nav class="main-nav">
+      <a href="#specs">SPECIFICATIONS</a><a href="#colour">COLOUR LAB</a><a href="#history">TIMELINE</a><a href="#designer">THE DESIGNER</a><a href="#guides">GUIDELINES</a>
+    </nav>
+    <a class="github-link" href="https://github.com/mdshihab56" target="_blank" rel="noopener">
+      <span class="github-dot"></span><span class="creator-credit">MADE BY <b>MD. SHIHAB SIKDER</b></span><span class="github-label">GITHUB</span><span class="external">↗</span>
+    </a>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse"></span> NATIONAL SYMBOL / DESIGN SYSTEM 001</div>
+        <h1>ONE FLAG.<br><span>EXACT BY DESIGN.</span></h1>
+        <p class="hero-description">An interactive guide to the National Flag of Bangladesh. Explore its official proportions, inspect colour values, prepare vector artwork and discover the history behind a symbol of sovereignty.</p>
+        <div class="hero-actions"><a class="button button-solid" href="#specs">ENTER THE LAB <b>↘</b></a><a class="button" href="#history">EXPLORE THE STORY</a></div>
+        <div class="hero-meta">
+          <div><b>10:6</b><small>FLAG RATIO</small></div><div><b>1971</b><small>VICTORY YEAR</small></div><div><b>55<span>Y</span></b><small>IN 2026</small></div>
+        </div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="coordinate coord-a">23° 41′ N</div><div class="coordinate coord-b">90° 21′ E</div>
+        <div class="pixel-orbit orbit-one"></div><div class="pixel-orbit orbit-two"></div>
+        <div class="flag-frame">
+          <div class="flag-art" id="heroFlag"><span class="flag-disc"></span><span class="flag-grid"></span></div>
+          <div class="flag-corner corner-tl"></div><div class="flag-corner corner-tr"></div><div class="flag-corner corner-bl"></div><div class="flag-corner corner-br"></div>
+        </div>
+        <div class="art-caption"><span>FIG. 01 — NATIONAL FLAG</span><span>VECTOR / 10×6</span></div>
+        <div class="pixel-sparks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Victory Day message"><div class="ticker-track">
+      <span>16 DECEMBER 1971</span><b>✳</b><span>VICTORY DAY</span><b>✳</b><span>BANGLADESH</span><b>✳</b><span>16 DECEMBER 1971</span><b>✳</b><span>VICTORY DAY</span><b>✳</b><span>BANGLADESH</span><b>✳</b>
+    </div></div>
+
+    <section class="content-section section-shell" id="specs">
+      <div class="section-heading reveal"><div><div class="section-index">01 / GEOMETRY ENGINE</div><h2>THE PROPORTION LAB<span class="accent">.</span></h2></div><p>Choose a measurement system and enter the flag length. All other dimensions follow the 10:6 construction ratio.</p></div>
+      <div class="two-col">
+        <article class="panel reveal">
+          <div class="panel-top"><div><span class="panel-code">INPUT_01</span><h3>Dimension calculator</h3></div><span class="status">LIVE DATA <i></i></span></div>
+          <div class="form-grid">
+            <label class="control wide"><span>FLAG LENGTH</span><div class="input-unit"><input id="length" type="number" min="0.001" step="any" value="10"><select id="unit" aria-label="Measurement unit"><option value="ft">ft · Feet</option><option value="in">in · Inches</option><option value="m">m · Metres</option><option value="cm">cm · Centimetres</option><option value="mm">mm · Millimetres</option><option value="px">px · Pixels</option></select></div></label>
+            <label class="control"><span>FLAG WIDTH</span><input id="width" readonly></label>
+            <label class="control"><span>RED DISC RADIUS</span><input id="radius" readonly></label>
+            <label class="control"><span>DISC CENTRE FROM HOIST</span><input id="centre" readonly></label>
+            <label class="control"><span>DISC DIAMETER</span><input id="diameter" readonly></label>
+          </div>
+          <div class="spec-strip" id="specSummary">RATIO 5:3 <span>·</span> RADIUS 20% OF LENGTH <span>·</span> CENTRE 45% FROM HOIST</div>
+          <div class="notice"><b>DESIGN NOTE</b><p>The red disc is offset towards the hoist. Its centre is at 9/20 of the flag length, rather than at the geometric centre.</p></div>
+          <div class="preset-area"><div class="mini-heading">QUICK SIZE PRESETS</div><div class="preset-grid">
+            <button class="preset" data-length="10" data-unit="ft"><b>10 × 6 ft</b><small>BUILDING / LARGE</small></button>
+            <button class="preset" data-length="5" data-unit="ft"><b>5 × 3 ft</b><small>BUILDING / MEDIUM</small></button>
+            <button class="preset" data-length="2.5" data-unit="ft"><b>2.5 × 1.5 ft</b><small>BUILDING / SMALL</small></button>
+            <button class="preset" data-length="15" data-unit="in"><b>15 × 9 in</b><small>VEHICLE / LARGE</small></button>
+            <button class="preset" data-length="10" data-unit="in"><b>10 × 6 in</b><small>VEHICLE / SMALL</small></button>
+            <button class="preset" data-length="1200" data-unit="px"><b>1200 × 720 px</b><small>DIGITAL CANVAS</small></button>
+          </div></div>
+        </article>
+
+        <article class="panel reveal">
+          <div class="panel-top"><div><span class="panel-code">OUTPUT_01</span><h3>Live construction preview</h3></div><span class="tag">10 : 6 CANVAS</span></div>
+          <div class="preview-stage" id="previewStage">
+            <div class="measure measure-top" id="topDimension">LENGTH / 10 ft</div><div class="measure measure-side" id="sideDimension">WIDTH / 6 ft</div>
+            <div class="preview-flag" id="previewFlag"><span class="preview-disc" id="previewDisc"></span><div class="preview-grid" id="previewGrid"></div></div>
+            <div class="stage-origin">HOIST / 0,0</div>
+          </div>
+          <div class="preview-controls"><label class="toggle"><input type="checkbox" id="gridToggle" checked><span class="toggle-ui"></span> PIXEL GRID</label><label class="toggle"><input type="checkbox" id="measureToggle" checked><span class="toggle-ui"></span> DIMENSIONS</label></div>
+          <div class="export-row"><button class="button button-solid" id="exportSvg">EXPORT SVG ↗</button><button class="button" id="copySpecs">COPY SPEC SHEET</button></div>
+          <p class="micro-copy">SVG exports as scalable vector artwork. Pixel-grid and measurement overlays are preview aids and are not included in the exported flag.</p>
+        </article>
+      </div>
+      <div class="panel extra-panel reveal">
+        <div class="panel-top"><div><span class="panel-code">OUTPUT_02</span><h3>Print resolution estimator</h3></div><span class="tag">RASTER WORKFLOW</span></div>
+        <p class="panel-description">Convert a physical flag length into a recommended pixel canvas for common print resolutions. The flag's 5:3 ratio is retained.</p>
+        <div class="resolution-controls"><label class="control"><span>PRINT LENGTH (INCHES)</span><input id="printLength" type="number" min="0.1" step="any" value="60"></label><label class="control"><span>RESOLUTION (DPI)</span><select id="dpi"><option value="72">72 DPI · SCREEN</option><option value="150">150 DPI · DRAFT</option><option value="300" selected>300 DPI · PRINT</option><option value="600">600 DPI · HIGH DETAIL</option></select></label><div class="pixel-output"><small>OUTPUT CANVAS</small><b id="pixelOutput">18000 × 10800 px</b></div></div>
+      </div>
+    </section>
+
+    <section class="content-section section-shell" id="colour">
+      <div class="section-heading reveal"><div><div class="section-index">02 / COLOUR SCIENCE</div><h2>THE COLOUR LAB<span class="accent">.</span></h2></div><p>Inspect editable digital colour values and convert between HEX, RGB and CMYK approximations.</p></div>
+      <div class="two-col">
+        <article class="panel reveal">
+          <div class="panel-top"><div><span class="panel-code">COLOUR_01</span><h3>Digital colour references</h3></div><span class="status">EDITABLE <i></i></span></div>
+          <div class="colour-entry">
+            <div class="colour-row"><div class="colour-chip" id="greenChip"></div><div class="colour-fields"><label class="control"><span>FLAG GREEN · HEX</span><input id="greenHex" value="#006A4E" maxlength="7"></label><label class="control"><span>RGB</span><input id="greenRgb" readonly></label><label class="control"><span>CMYK*</span><input id="greenCmyk" readonly></label></div></div>
+            <div class="colour-row"><div class="colour-chip" id="redChip"></div><div class="colour-fields"><label class="control"><span>FLAG RED · HEX</span><input id="redHex" value="#F42A41" maxlength="7"></label><label class="control"><span>RGB</span><input id="redRgb" readonly></label><label class="control"><span>CMYK*</span><input id="redCmyk" readonly></label></div></div>
+          </div>
+          <div class="notice"><b>PRINT ACCURACY</b><p>*CMYK values are mathematical RGB conversions. Actual print colour depends on the ICC profile, ink, substrate and print process. Always proof against an authorised physical reference.</p></div>
+          <button class="button button-solid" id="copyColours">COPY COLOUR VALUES</button>
+        </article>
+        <article class="panel reveal">
+          <div class="panel-top"><div><span class="panel-code">COLOUR_02</span><h3>Material preview</h3></div><span class="tag">LIVE UPDATE</span></div>
+          <div class="material-tabs" role="group" aria-label="Preview material"><button class="material-tab active" data-material="fabric">FABRIC</button><button class="material-tab" data-material="paper">PAPER</button><button class="material-tab" data-material="screen">SCREEN</button></div>
+          <div class="material-stage fabric" id="materialStage"><div class="material-flag" id="materialFlag"><span id="materialDisc"></span></div><div class="material-label" id="materialLabel">TEXTILE SIMULATION / SOFT LIGHT</div></div>
+          <p class="micro-copy">Material modes are visual simulations only. They do not reproduce the colour behaviour of a real printer or textile dye.</p>
+        </article>
+      </div>
+      <div class="panel reveal colour-reference">
+        <div><span class="panel-code">REFERENCE / CAUTION</span><h3>Digital colour is not the legal colour specification.</h3><p>The Bangladesh Flag Rules describe textile dye formulations, including Procion Brilliant Green H-2RS and Procion Brilliant Orange H-2RS. HEX, RGB and CMYK are useful workflow approximations, not a substitute for those formulations or an approved physical swatch.</p></div>
+        <div class="colour-warning">VERIFY<br><b>BEFORE<br>PRODUCTION</b></div>
+      </div>
+    </section>
+
+    <section class="content-section section-shell" id="history">
+      <div class="section-heading reveal"><div><div class="section-index">03 / NATIONAL MEMORY</div><h2>THE DAY WE ROSE<span class="accent">.</span></h2></div><p>16 December 1971 is remembered as the day of victory after the Liberation War of Bangladesh.</p></div>
+      <div class="countdown-panel reveal"><div><span class="panel-code">NEXT VICTORY DAY / COUNTDOWN</span><h3>THE COUNTDOWN<br>TO <span>16 DECEMBER.</span></h3><p id="countdownLabel">Counting down to Victory Day.</p></div><div class="countdown" aria-live="off"><div><b id="days">000</b><small>DAYS</small></div><div><b id="hours">00</b><small>HOURS</small></div><div><b id="minutes">00</b><small>MINUTES</small></div><div><b id="seconds">00</b><small>SECONDS</small></div></div></div>
+      <div class="timeline">
+        <article class="timeline-item reveal"><span>01 / 1971</span><b>LIBERATION</b><p>The Liberation War leads to the emergence of an independent Bangladesh.</p></article>
+        <article class="timeline-item reveal"><span>02 / 16 DEC</span><b>VICTORY</b><p>Victory Day commemorates the triumph and the sacrifices of the Liberation War.</p></article>
+        <article class="timeline-item reveal"><span>03 / 1972</span><b>FLAG ORDER</b><p>The Bangladesh National Anthem, Flag and Emblem Order, 1972 establishes key national symbols.</p></article>
+        <article class="timeline-item reveal"><span>04 / 2026</span><b>55 YEARS</b><p>Bangladesh marks 55 years since the victory of 1971.</p></article>
+      </div>
+    </section>
+
+
+    <section class="content-section section-shell" id="designer">
+      <div class="section-heading reveal">
+        <div><div class="section-index">04 / THE ARTIST BEHIND THE FLAG</div><h2>QUAMRUL HASSAN<span class="accent">.</span></h2></div>
+        <p>Artist, cultural figure and the designer who gave Bangladesh’s national flag its present form in 1972.</p>
+      </div>
+      <div class="artist-feature reveal">
+        <div class="artist-monogram artist-portrait">
+          <img src="quamrul-hassan.jpg" alt="Portrait of Bangladeshi artist Quamrul Hassan" onerror="this.style.display='none';this.parentElement.classList.add('portrait-missing')">
+          <div class="portrait-fallback" aria-hidden="true"><span>ক</span><i></i><b>1921—1988</b></div>
+          <span class="portrait-caption">QUAMRUL HASSAN · 1921–1988</span>
+        </div>
+        <div class="artist-copy">
+          <div class="artist-kicker">KAMRUL HASAN · “PATUA”</div>
+          <h3>An artist whose work became part of a nation’s identity.</h3>
+          <p><strong>Quamrul Hassan (2 December 1921 – 2 February 1988)</strong> was a prominent Bangladeshi painter and designer, widely known as “Patua”. Born in Kolkata, he moved to Dhaka after the 1947 Partition. In 1948, he worked with artist Zainul Abedin to establish the Government Institute of Fine Arts in Dhaka, now the Faculty of Fine Arts at the University of Dhaka, where he taught until 1960.</p>
+          <p>Hassan worked across painting, watercolour, gouache, printmaking and drawing. His art drew inspiration from the visual language of Bengal’s folk traditions while engaging with the social and political life of the region. During the Liberation War, he also contributed through powerful political artwork.</p>
+          <p>Following independence, Hassan was entrusted with refining the national flag. In 1972, he gave the flag its present simplified form: the golden map was removed, leaving the red disc on a green field. This made the design clearer and easier to reproduce while preserving the central symbolism of the flag.</p>
+          <a class="artist-wiki" href="https://en.wikipedia.org/wiki/Quamrul_Hassan" target="_blank" rel="noopener">READ QUAMRUL HASSAN’S BIOGRAPHY ON WIKIPEDIA ↗</a>
+        </div>
+      </div>
+      <div class="meaning-grid">
+        <article class="meaning-card green-meaning reveal"><div class="meaning-swatch"></div><div><span class="panel-code">THE GREEN FIELD</span><h3>Land, life and vitality.</h3><p>The green field represents the lush greenery, vitality and youthful energy of Bangladesh.</p></div></article>
+        <article class="meaning-card red-meaning reveal"><div class="meaning-swatch"><i></i></div><div><span class="panel-code">THE RED DISC</span><h3>Sunrise and sacrifice.</h3><p>The red disc evokes the rising sun of independence and the blood shed by those who gave their lives in the Liberation War.</p></div></article>
+      </div>
+      <p class="artist-history-note reveal"><b>A NOTE ON THE FLAG’S ORIGINS:</b> The original 1971 flag was created through the work of student activists and artist Shib Narayan Das, and included a golden map of Bangladesh. Quamrul Hassan’s important contribution was the post-independence redesign that produced the present national flag. <a href="https://www.dhakatribune.com/bangladesh/bangladesh-others/46362/the-birth-of-our-banner" target="_blank" rel="noopener">Read about the flag’s early history ↗</a></p>
+    </section>
+
+    <section class="content-section section-shell" id="guides">
+      <div class="section-heading reveal"><div><div class="section-index">05 / PRODUCTION NOTES</div><h2>DETAILS MATTER<span class="accent">.</span></h2></div><p>A responsible reproduction considers geometry, material, display and the dignity of the national flag.</p></div>
+      <div class="guide-grid">
+        <article class="guide-card reveal"><span>01</span><h3>KEEP THE RATIO</h3><p>Maintain the 10:6 (5:3) length-to-width ratio. Never stretch the artwork independently.</p></article>
+        <article class="guide-card reveal"><span>02</span><h3>PLACE THE DISC</h3><p>Radius is one-fifth of length. Centre is 9/20 of length from the hoist and halfway down the width.</p></article>
+        <article class="guide-card reveal"><span>03</span><h3>PROOF THE MATERIAL</h3><p>Test colour on the actual fabric or print stock. A screen preview cannot guarantee a physical match.</p></article>
+        <article class="guide-card reveal"><span>04</span><h3>DISPLAY WITH DIGNITY</h3><p>Use a clean, intact flag and follow the applicable rules for display, handling and disposal.</p></article>
+        <article class="guide-card reveal"><span>05</span><h3>CHECK THE RULES</h3><p>Institutional, official and public display requirements may depend on context. Consult the current rules.</p></article>
+        <article class="guide-card reveal"><span>06</span><h3>VERIFY PRODUCTION</h3><p>For bulk or official production, confirm current specifications with the relevant authority.</p></article>
+      </div>
+      <div class="source-panel reveal"><span class="panel-code">PRIMARY REFERENCES</span><p>This is an independent educational design aid, not an official government publication or legal certification.</p><div><a href="https://bdlaws.minlaw.gov.bd/act-print-418.html" target="_blank" rel="noopener">BANGLADESH NATIONAL ANTHEM, FLAG AND EMBLEM ORDER, 1972 ↗</a><a href="https://file.mofa.gov.bd/uploads/17a82527-2d2c-43fa-a913-76a534396210/667/28a/b0a/66728ab0a55a7907618245.pdf" target="_blank" rel="noopener">BANGLADESH FLAG RULES ↗</a><a href="https://www.newagebd.net/article/219153/quamrul-hassans-102nd-birth-anniv-today" target="_blank" rel="noopener">QUAMRUL HASSAN — NEW AGE BIOGRAPHY ↗</a></div></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#top"><span class="brand-mark"><i></i></span><span>NATIONAL FLAG<span class="brand-slash">/</span> BANGLADESH</span></a><span>MADE BY MD. SHIHAB SIKDER · WITH RESPECT FOR BANGLADESH</span><a href="https://github.com/mdshihab56" target="_blank" rel="noopener">GITHUB.COM/MDShIHAB56 ↗</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
